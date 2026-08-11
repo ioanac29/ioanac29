@@ -10,6 +10,6 @@ Product Manager building and experimenting with AI products, workflows, and prot
 
 ## Learning
 
-**CS50's Introduction to Computer Science — Harvard University / edX**  
+**CS50's Introduction to Computer Science - Harvard University / edX**  
 
 Completed hands-on programming coursework and exercises in C, Python, SQL, HTML, CSS, and JavaScript.
